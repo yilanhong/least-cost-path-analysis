@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?><messages><msg code="0" type="2">Start Time: November 20, 2025 4:02:47 PM</msg><msg code="-2147467259" type="100">﻿Traceback (most recent call last):
+﻿  File "C:\Users\yilan\OneDrive\Documents\GGR321 !!!\GGR321 A3 Yilan Hong 1010259480\Data\Part1\Part1Toolbox.atbx\ToblersScript.tool\tool.script.execute.py", line 5, in &lt;module&gt;
+﻿  File "C:\Users\yilan\AppData\Local\Programs\ArcGIS\Pro\Resources\ArcPy\arcpy\__init__.py", line 764, in GetParameter
+﻿    return gp.getParameter(index)
+﻿           ^^^^^^^^^^^^^^^^^^^^^^
+﻿  File "C:\Users\yilan\AppData\Local\Programs\ArcGIS\Pro\Resources\ArcPy\arcpy\geoprocessing\_base.py", line 252, in getParameter
+﻿    self._gp.GetParameter(*gp_fixargs(args, True)))
+﻿    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+﻿RuntimeError: Object: Error in getting parameter
+</msg><msg code="0" type="0">Failed script Tobler's Formula Script...</msg><msg code="-2147467259" type="100">Failed to execute (ToblersScript).</msg><msg code="0" type="3">Failed at November 20, 2025 4:02:47 PM (Elapsed Time: 0.07 seconds)</msg></messages>
