@@ -1,4 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?><messages><msg code="0" type="2">Start Time: November 20, 2025 2:31:25 PM</msg><msg code="-2147467259" type="100">﻿Traceback (most recent call last):
-﻿  File "C:\Users\yilan\OneDrive\Documents\GGR321 !!!\GGR321 A3 Yilan Hong 1010259480\Data\Part1\Part1Toolbox.atbx\DictionaryScript.tool\tool.script.execute.py", line 56, in &lt;module&gt;
-﻿NameError: name 'LeastPath' is not defined
-</msg><msg code="0" type="0">Failed script Dictionary Script Part 1...</msg><msg code="-2147467259" type="100">Failed to execute (DictionaryScript).</msg><msg code="0" type="3">Failed at November 20, 2025 2:31:25 PM (Elapsed Time: 0.08 seconds)</msg></messages>
